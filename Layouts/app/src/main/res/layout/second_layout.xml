@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#B9F6CA"
+    tools:context=".SecondLayout">
+
+    <TextView
+        android:id="@+id/tv1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="120dp"
+        android:layout_marginRight="10dp"
+        android:background="#F4FF81"
+        android:text="This activity is in Relative layout">
+    </TextView>
+
+    <TextView
+        android:id="@+id/tv2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tv1"
+        android:layout_alignLeft="@id/tv1"
+        android:layout_marginRight="10dp"
+        android:background="#F4FF81"
+        android:paddingTop="10dp"
+        android:text="Click on the button to goto the previous layout">
+    </TextView>
+
+    <Button
+        android:id="@+id/b1"
+        android:layout_width="282dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/tv2"
+        android:layout_alignRight="@+id/tv2"
+        android:layout_marginTop="10dp"
+        android:onClick="previous"
+        android:text="Goto Constraint layout"
+        app:backgroundTint="#F4511E">
+    </Button>
+
+</RelativeLayout>

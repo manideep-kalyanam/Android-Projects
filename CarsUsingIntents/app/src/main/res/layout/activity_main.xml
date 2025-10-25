@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+    <HorizontalScrollView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_weight="0.2">
+
+            <Button
+
+                android:id="@+id/maruti"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:textStyle="bold"
+                android:layout_margin="5dp"
+                android:text="Maruti"
+                android:onClick="maruti" />
+
+            <Button
+
+                android:id="@+id/hyundai"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_margin="5dp"
+                android:layout_weight="0.33"
+                android:text="Hyundai"
+                android:textStyle="bold"
+                android:onClick="hyundai"/>
+
+            <Button
+
+                android:id="@+id/toyota"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:text="Toyota"
+                android:layout_margin="5dp"
+                android:textStyle="bold"
+                android:onClick="toyota"/>
+
+            <Button
+
+                android:id="@+id/mahindra"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33"
+                android:text="Mahindra"
+                android:layout_margin="5dp"
+                android:textStyle="bold"
+                android:onClick="mahindra"/>
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="0.8"
+        android:orientation="horizontal">
+
+        <FrameLayout
+
+            android:id="@+id/fragb"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.3">
+
+        </FrameLayout>
+
+        <FrameLayout
+
+            android:id="@+id/fragc"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.7">
+
+        </FrameLayout>
+
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background1"
+    tools:context=".MainScreen">
+
+
+    <TextView
+        android:id="@+id/textViewHead"
+        android:layout_width="325dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="38dp"
+        android:layout_marginTop="40dp"
+        android:text="Provide your Journey details"
+        android:textSize="20dp"
+        android:textAlignment="center"
+        android:layout_gravity="center_horizontal"
+        android:textStyle="bold"/>
+
+    <Spinner
+        android:id="@+id/spinner1"
+        android:layout_width="140dp"
+        android:layout_height="28dp"
+        android:layout_below="@+id/textViewHead"
+        android:layout_marginLeft="38dp"
+        android:layout_marginTop="35dp"
+        android:layout_marginRight="45dp"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="38dp"
+        tools:layout_editor_absoluteY="98dp" />
+
+    <Spinner
+        android:id="@+id/spinner2"
+        android:layout_width="140dp"
+        android:layout_height="28dp"
+        android:layout_below="@+id/textViewHead"
+        android:layout_marginTop="35dp"
+        android:layout_toRightOf="@+id/spinner1"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="222dp"
+        tools:layout_editor_absoluteY="98dp" />
+
+    <TextView
+        android:id="@+id/textViewDate"
+        android:layout_width="108dp"
+        android:layout_height="28dp"
+        android:layout_below="@+id/spinner1"
+        android:layout_alignLeft="@+id/spinner1"
+        android:layout_marginTop="30dp"
+        android:text="Date of journey"
+        android:gravity="center"
+        android:textAlignment="center"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="38dp"
+        tools:layout_editor_absoluteY="173dp" />
+
+    <ImageButton
+        android:id="@+id/imageButtonDate"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_below="@+id/spinner1"
+        android:layout_marginLeft="0dp"
+        android:layout_marginTop="28dp"
+        android:layout_toRightOf="@+id/textViewDate"
+        android:onClick="date"
+        android:scaleType="centerCrop"
+        app:srcCompat="@drawable/cal3"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="143dp"
+        tools:layout_editor_absoluteY="163dp" />
+
+    <Spinner
+        android:id="@+id/spinner3"
+        android:layout_width="140dp"
+        android:layout_height="28dp"
+        android:layout_below="@+id/spinner2"
+        android:layout_alignLeft="@+id/spinner2"
+        android:layout_marginTop="30dp"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="222dp"
+        tools:layout_editor_absoluteY="173dp" />
+
+    <TextView
+        android:id="@+id/textViewDep"
+        android:layout_width="108dp"
+        android:layout_height="28dp"
+        android:layout_below="@+id/textViewDate"
+        android:layout_alignLeft="@+id/textViewDate"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="30dp"
+        android:text="Departure time"
+        android:gravity="center"
+        android:textAlignment="center"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="38dp"
+        tools:layout_editor_absoluteY="238dp" />
+
+    <ImageButton
+        android:id="@+id/imageButtonDep"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_below="@+id/imageButtonDate"
+        android:layout_marginTop="26dp"
+        android:layout_toRightOf="@+id/textViewDep"
+        android:onClick="Departure"
+        android:scaleType="centerCrop"
+        app:srcCompat="@drawable/cal3"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="145dp"
+        tools:layout_editor_absoluteY="229dp" />
+
+    <TextView
+        android:id="@+id/textViewArr"
+        android:layout_width="108dp"
+        android:layout_height="28dp"
+        android:layout_below="@+id/spinner3"
+        android:layout_alignLeft="@+id/spinner3"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:text="Arrival time"
+        android:textAlignment="center"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="222dp"
+        tools:layout_editor_absoluteY="238dp" />
+
+    <ImageButton
+        android:id="@+id/imageButtonArr"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_below="@+id/spinner3"
+        android:layout_marginTop="28dp"
+        android:layout_toRightOf="@+id/textViewArr"
+        android:onClick="Arrival"
+        android:scaleType="centerCrop"
+        app:srcCompat="@drawable/cal3"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="329dp"
+        tools:layout_editor_absoluteY="229dp" />
+
+    <Spinner
+        android:id="@+id/spinner4"
+        android:layout_width="325dp"
+        android:layout_height="28dp"
+        android:layout_below="@+id/textViewDep"
+        android:layout_alignLeft="@+id/textViewDep"
+        android:layout_marginTop="30dp"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="41dp"
+        tools:layout_editor_absoluteY="328dp" />
+
+
+
+
+</RelativeLayout>
